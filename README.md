@@ -1,172 +1,67 @@
 # Personal Portfolio Website
 
-A modern, fully responsive personal portfolio website built with React, Vite, and Tailwind CSS. Features advanced animations, parallax scrolling effects, and smooth interactions to showcase projects and skills professionally.
+## Author
+Kella
 
-## Live Demo
+## Project Description
+A fully responsive, animated personal portfolio website built from scratch using React and Vite. The site includes a sticky navigation, Hero, About, Skills, Projects, Contact, and Footer sections, plus parallax scrolling and multiple on-scroll animations. The design is custom and optimized for mobile, tablet, and desktop.
 
-🌐 **[View Live Portfolio](https://your-portfolio-url.vercel.app)**
-
-## Features
-
-✨ **Modern UI & Animations**
-- Smooth fade and slide-in animations on scroll
-- Parallax scrolling effects
-- Glassmorphism design elements
-- Gradient text and interactive buttons
-
-📱 **Fully Responsive Design**
-- Mobile-first approach
-- Optimized for mobile (375px), tablet (768px), and desktop (1280px)
-- Flexible grid layouts and adaptive typography
-
-🎯 **Core Sections**
-- **Hero Section**: Eye-catching introduction with call-to-action buttons
-- **About**: Personal bio and background information
-- **Skills**: Visual skill bars with proficiency levels
-- **Projects**: Showcase of featured projects with descriptions and links
-- **Contact**: Contact form and social media links
-- **Footer**: Navigation and social links
-
-⚡ **Performance Optimized**
-- Code splitting and lazy loading
-- Image optimization (WebP format)
-- Lighthouse score: 85+
-- Fast load times with Vite bundler
-
-♿ **Accessibility**
-- Semantic HTML structure
-- ARIA labels and descriptions
-- Keyboard navigation support
-- Respects `prefers-reduced-motion` setting
-- High contrast ratios
+## Live Site
+Add your deployed URL here after deployment:
+- https://your-live-portfolio-url.vercel.app
 
 ## Tech Stack
+- React
+- Vite
+- Framer Motion
+- react-scroll-parallax
+- CSS (custom, component-based architecture)
+- Git + GitHub
+- Vercel or Netlify for deployment
 
-### Frontend
-- **React** 18+ - UI library
-- **Vite** - Build tool and dev server
-- **Tailwind CSS** - Utility-first CSS framework
-- **Framer Motion** - Animation library
-- **React Intersection Observer** - Scroll-based animations
+## Features Implemented
+- Fully responsive layout for 375px, 768px, and 1280px breakpoints
+- Sticky navigation with mobile menu
+- Required sections: Hero, About, Skills, Projects, Contact, Footer
+- Projects section with at least 3 entries and GitHub links
+- At least 1 parallax effect
+- At least 3 on-scroll reveal animations
+- `prefers-reduced-motion` accessibility support
+- Semantic structure and keyboard-focus styles
 
-### Deployment
-- **Vercel** - Hosting and continuous deployment
-- **GitHub** - Version control and repository
+## Local Setup Instructions
+1. Clone the repository:
+   - `git clone <your-repo-url>`
+2. Go to the project folder:
+   - `cd portfolio`
+3. Install dependencies:
+   - `npm install`
+4. Start development server:
+   - `npm run dev`
+5. Open in browser:
+   - `http://localhost:5173`
 
-## Getting Started
+## Build and Preview
+- Production build:
+  - `npm run build`
+- Preview production build locally:
+  - `npm run preview`
 
-### Prerequisites
-- Node.js 16+ and npm
+## Deployment (Vercel)
+1. Push this project to a public GitHub repository.
+2. Sign in to Vercel and import the repository.
+3. Use default build settings:
+   - Build command: `npm run build`
+   - Output directory: `dist`
+4. Deploy and copy the generated HTTPS URL.
+5. Update the `Live Site` section in this README with the real URL.
 
-### Installation
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/yourusername/portfolio.git
-cd portfolio
-```
-
-2. **Install dependencies**
-```bash
-npm install
-```
-
-3. **Start the development server**
-```bash
-npm run dev
-```
-
-The app will be available at `http://localhost:5173`
-
-## Development
-
-### Available Scripts
-
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build locally
-
-### Project Structure
-
-```
-portfolio/
-├── src/
-│   ├── components/
-│   │   ├── Navigation.jsx
-│   │   ├── Hero.jsx
-│   │   ├── About.jsx
-│   │   ├── Skills.jsx
-│   │   ├── Projects.jsx
-│   │   ├── Contact.jsx
-│   │   └── Footer.jsx
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── public/
-├── tailwind.config.js
-├── vite.config.js
-└── package.json
-```
-
-## Customization
-
-### Update Personal Information
-
-1. **Hero Section** - Edit `src/components/Hero.jsx`
-   - Change name, title, and bio
-   - Update call-to-action buttons
-
-2. **About Section** - Edit `src/components/About.jsx`
-   - Replace bio text
-   - Update current focus areas
-
-3. **Skills Section** - Edit `src/components/Skills.jsx`
-   - Modify skill names and proficiency levels
-   - Add/remove technologies
-
-4. **Projects Section** - Edit `src/components/Projects.jsx`
-   - Replace project details
-   - Update GitHub and demo links
-
-5. **Contact Section** - Edit `src/components/Contact.jsx`
-   - Update email address
-   - Add social media links
-
-### Customize Colors & Branding
-
-Edit `tailwind.config.js` to customize colors and fonts.
-
-## Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. Push your code to GitHub
-2. Connect your repository to [Vercel](https://vercel.com)
-3. Vercel will automatically deploy
-
-### Deploy to Netlify
-
-1. Build the project: `npm run build`
-2. Connect `dist` folder to Netlify
-
-## Lighthouse Scores
-
-- Performance: 85+
-- Accessibility: 95+
+## Lighthouse Checklist Targets
+- Performance: 80+
+- Accessibility: 90+
 - Best Practices: 90+
-- SEO: 90+
+- SEO: 85+
 
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-## License
-
-This project is open source and available under the MIT License.
-
----
-
-**Built with ❤️ using React, Vite, and Tailwind CSS**
+## Notes
+- Replace placeholder profile links/email in source files with your real details before final submission.
+- Replace the resume link in Hero with your hosted resume URL.
